@@ -39,15 +39,15 @@
   },
   "dependencies": {
     "handlebars-helpers": "~0.3.0",
-    "handlebars": "1.0.10",
-    "lodash": "~1.2.1"
+    "handlebars": "4.7.10",
+    "lodash": "~4.18.1"
   },
   "devDependencies": {
     "grunt-contrib-jshint": "~0.1.1",
-    "grunt": "~0.4.1"
+    "grunt": "~1.6.3"
   },
   "peerDependencies": {
-    "grunt": "~0.4.1"
+    "grunt": "~1.6.3"
   },
   "keywords": [
     "assemble",
